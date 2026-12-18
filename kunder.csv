@@ -1,0 +1,12 @@
+customer_type,customer_id,name,email,city,personal_id,org_number
+privat,C001,Tobias Forge,tobias@exempel.se,Stockholm,19810303-0111,
+privat,C002,Mikael Åkerfeldt,mikael@exempel.se,Stockholm,19800101-0101,
+företag,C003,Ghost AB,info@ghost.com,New York,,556123-4565
+privat,C004,Fredrik Åkesson,fredrik@exempel.se,Stockholm,19810303-0121,
+privat,C005,Martin Mendez,martin@exempel.se,Madrid,19850701-0101,
+företag,C006,Strandmacka AB,info@strandmacka.se,Toronto,,557722-1234
+privat,C007,Tommy Larsson,tommy@exempel.se,Stockholm,19640205-0777,
+privat,C008,Barre Mård,barre@exempel.se,Göteborg,19880305-0160,
+företag,C009,Såpugglan AB,info@gsapugglan.com,Malmö,,556124-4646
+företag,C010,Restaurang Vardag AB,info@r-vardag.se,New York,,556123-4565
+
